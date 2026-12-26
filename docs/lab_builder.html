@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>صانع المختبرات التفاعلية — لأي درس ومادة</title>
+  <title>المختبر التفاعلي</title>
   <style id="embeddedFontsStyle">
     @font-face {
   font-family: 'Cairo';
@@ -475,8 +475,8 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-group">
-        <span id="subjectBadge" class="brand-badge">صانع المختبرات العام</span>
-        <h1 id="pageTitle">أنشئ مختبراً تفاعلياً لأي درس ومادة</h1>
+        <span id="subjectBadge" class="brand-badge">المختبر التفاعلي</span>
+        <h1 id="pageTitle">المختبر التفاعلي</h1>
       </div>
       <div class="topbar-actions">
         <a href="index.html" class="btn btn-outline-light">فهرس المختبرات</a>
@@ -497,7 +497,7 @@
       </div>
 
       <div class="presets-bar">
-        <button class="btn btn-secondary" type="button" data-preset="ohm">نموذج فيزياء: قانون أوم</button>
+        <button class="btn btn-secondary" type="button" data-preset="general">نموذج عام فارغ</button>
         <button class="btn btn-secondary" type="button" data-preset="boyle">نموذج كيمياء: قانون بويل</button>
         <button class="btn btn-secondary" type="button" data-preset="quad">نموذج رياضيات: الدالة التربيعية</button>
         <button class="btn btn-secondary" type="button" data-preset="bio">نموذج أحياء: التمثيل الضوئي</button>
@@ -668,23 +668,23 @@
       }
 
       const PRESETS = {
-        ohm: {
-          subject: 'الفيزياء',
-          title: 'قانون أوم والدائرة الكهربائية',
-          concept: 'تتناسب شدة التيار الكهربائي طردياً مع فرق الجهد وعكسياً مع المقاومة عند ثبوت درجة الحرارة.',
-          formulaLabel: 'شدة التيار I (أمبير)',
-          formulaExpr: 'V / R',
-          v1: { name: 'فرق الجهد', sym: 'V', unit: 'فولت', min: 1, max: 24, def: 12 },
-          v2: { name: 'المقاومة', sym: 'R', unit: 'أوم', min: 2, max: 20, def: 10 },
+        general: {
+          subject: 'عام',
+          title: 'المختبر التفاعلي',
+          concept: 'أدخل المفهوم الأساسي للدرس هنا ليظهر للطلاب أسفل المحاكاة.',
+          formulaLabel: 'النتيجة',
+          formulaExpr: 'A * B',
+          v1: { name: 'المتغير الأول', sym: 'A', unit: '', min: 1, max: 20, def: 5 },
+          v2: { name: 'المتغير الثاني', sym: 'B', unit: '', min: 1, max: 20, def: 4 },
           cards: [
-            'ما نص قانون أوم؟ | تتناسب شدة التيار طردياً مع فرق الجهد وعكسياً مع المقاومة: V = I × R.',
-            'ماذا يحدث للتيار عند مضاعفة المقاومة وثبوت الجهد؟ | يقل التيار إلى النصف لأن العلاقة عكسية.',
-            'ما وحدة قياس المقاومة الكهربائية؟ | الأوم (Ω).'
+            'السؤال الأول في بطاقة التسميع | الإجابة النموذجية للبطاقة الأولى.',
+            'السؤال الثاني في بطاقة التسميع | الإجابة النموذجية للبطاقة الثانية.',
+            'السؤال الثالث في بطاقة التسميع | الإجابة النموذجية للبطاقة الثالثة.'
           ],
           quiz: [
-            'إذا كان الجهد ١٢ فولت والمقاومة ٤ أوم، فكم شدة التيار؟ | ٣ أمبير | ٤٨ أمبير | ٨ أمبير | ٠٫٣٣ أمبير | 1 | I = ١٢ ÷ ٤ = ٣ أمبير.',
-            'عند ثبوت الجهد وزيادة المقاومة للضعف فإن التيار: | يتضاعف | يقل للنصف | يبقى ثابتاً | ينعدم | 2 | العلاقة عكسية بين التيار والمقاومة.',
-            'وحدة قياس شدة التيار الكهربائي هي: | الفولت | الأوم | الأمبير | الواط | 3 | يُقاس التيار بالأمبير.'
+            'نص السؤال الأول | الخيار الأول | الخيار الثاني | الخيار الثالث | الخيار الرابع | 1 | التفسير المختصر للإجابة الصحيحة.',
+            'نص السؤال الثاني | الخيار الأول | الخيار الثاني | الخيار الثالث | الخيار الرابع | 2 | التفسير المختصر للإجابة الصحيحة.',
+            'نص السؤال الثالث | الخيار الأول | الخيار الثاني | الخيار الثالث | الخيار الرابع | 3 | التفسير المختصر للإجابة الصحيحة.'
           ]
         },
         boyle: {
@@ -989,8 +989,8 @@
         } catch {}
       }
 
-      fillEditor(PRESETS.ohm);
-      renderLab(PRESETS.ohm);
+      fillEditor(PRESETS.general);
+      renderLab(PRESETS.general);
     })();
   </script>
 </body>
